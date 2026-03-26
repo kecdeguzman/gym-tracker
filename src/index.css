@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-green: #39ff14;
+  --color-neon-orange: #ff5e00;
+  --color-dark-bg: #0f0f13;
+  --color-panel: #1a1a24;
+}
+
+body {
+  background-color: var(--color-dark-bg);
+  color: #e5e7eb;
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+@utility neon-text-green {
+  text-shadow: 0 0 8px rgba(57, 255, 20, 0.8), 0 0 16px rgba(57, 255, 20, 0.4);
+}
+@utility neon-box-green {
+  box-shadow: 0 0 15px rgba(57, 255, 20, 0.6), inset 0 0 10px rgba(57, 255, 20, 0.2);
+}
+@utility neon-text-orange {
+  text-shadow: 0 0 8px rgba(255, 94, 0, 0.8), 0 0 16px rgba(255, 94, 0, 0.4);
+}
+@utility neon-box-orange {
+  box-shadow: 0 0 15px rgba(255, 94, 0, 0.6), inset 0 0 10px rgba(255, 94, 0, 0.2);
+}
